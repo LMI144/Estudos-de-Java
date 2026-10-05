@@ -5,7 +5,7 @@ public class Herancadepessoa {
 
     public void fazerniv(){
         this.idadde ++; //muito melhor que this.setIdade(this.getIdade() + 1)
-        System.out.println(this.getNome() + " acabou de fazer aniversario." + this.getIdadde() + " anos!");
+        System.out.println(this.getNome() + " acabou de fazer aniversario. +" + this.getIdadde() + " ano!");
     }
     
     public String getNome() {
@@ -34,6 +34,6 @@ public class Herancadepessoa {
     public String toString() { //converte objeto em texto
         return "Herancadepessoa{" + "nome=" + nome + ", idadde=" + idadde + ", sexo=" + sexo + '}';
     }
-    
-    
 }
+
+

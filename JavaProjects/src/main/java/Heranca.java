@@ -1,5 +1,4 @@
 public class Heranca {
-
     public static void main(String[] args) {
         Herancadepessoa h1 = new Herancadepessoa();
         Nerd n1 = new Nerd();
@@ -20,6 +19,7 @@ public class Heranca {
         p1.setEspecialidade("Hardware");
         p1.setSalario(9000.0f);
         p1.ensinar();
+        p1.fazerniv();
 
         fu1.setNome("Marcia");
         fu1.setSetor("limpeza");
